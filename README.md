@@ -9,7 +9,7 @@ Each chapter folder is reserved for **notes**, **proofs/exercises**, and **Java 
 
 | Part | Topic | Status | Progress |
 | :--- | :--- | :---: | :---: |
-| Part I | Foundations (Ch 1–5) | Pending | `0 / 5` |
+| Part I | Foundations (Ch 1–5) | In Progress | `0 / 5` |
 | Part II | Sorting & Order Statistics (Ch 6–9) | Pending | `0 / 4` |
 | Part III | Data Structures (Ch 10–13) | Pending | `0 / 4` |
 | Part IV | Advanced Design & Analysis (Ch 14–16) | Pending | `0 / 3` |
